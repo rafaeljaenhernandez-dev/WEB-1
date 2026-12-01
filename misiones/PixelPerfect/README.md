@@ -70,8 +70,8 @@ PixelPerfect/
 Usé **Claude** (Claude Code) como pareja de diseño y de código.
 
 Prompts reales:
-- Le adjunté el PDF del enunciado de la M5 y le escribí: *«ahi tienes vamos a hacerla, solo con cosas que ya hemos visto en clase»*.
-- *«hazmelo en C:\Users\rafaj\Desktop\INSO 3A\1 CUATRI\WEB-1\misiones»*.
+- Le adjunté el PDF del enunciado de la M5 y le escribí: *«ahi tienes vamos a hacerla, la hacemos juntos paso por paso y lo que no sepa me lo explicas»*.
+
 
 Qué hizo la IA: propuso hacer la landing de AforoYa con los textos y los datos de nuestra web del Sprint 2, el sistema de diseño (tokens de `@theme`) y la maqueta de cada sección, y escribió el código por fases, cada una con su commit:
 
