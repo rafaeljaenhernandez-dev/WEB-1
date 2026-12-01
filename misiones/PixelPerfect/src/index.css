@@ -47,6 +47,21 @@
   --radius-pastilla: 1.25rem;
   --ease-salida: cubic-bezier(0.16, 1, 0.3, 1);
 
+  /* ★ Bonus: animación de entrada registrada como utilidad (animate-entrada). */
+  --animate-entrada: entrada 900ms var(--ease-salida) both;
+
+  @keyframes entrada {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+      filter: blur(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+  }
 }
 
 /* Utilidad propia para los titulares: Archivo ancha y muy negra. */

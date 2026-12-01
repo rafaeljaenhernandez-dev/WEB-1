@@ -4,11 +4,13 @@ import WidgetAforo from "./WidgetAforo.jsx";
 
 // Portada: una columna en móvil y, desde lg (1024 px), una rejilla de
 // 12 columnas con el texto en 7 y el widget en 5.
+// ★ animate-entrada es la utilidad del bonus, registrada en @theme;
+// motion-safe: la quita si el sistema pide reducir el movimiento.
 export default function Portada() {
   return (
     <section
       id="inicio"
-      className="mx-auto grid max-w-6xl gap-12 px-margen pt-10 pb-seccion md:px-8 md:pt-16 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pt-20"
+      className="mx-auto grid max-w-6xl gap-12 motion-safe:animate-entrada px-margen pt-10 pb-seccion md:px-8 md:pt-16 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pt-20"
     >
       <div className="lg:col-span-7">
         <h1 className="titular text-5xl xs:text-6xl md:text-7xl xl:text-8xl">
