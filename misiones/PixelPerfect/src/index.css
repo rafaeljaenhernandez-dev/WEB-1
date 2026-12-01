@@ -1,0 +1,80 @@
+/* Tailwind v4, configuración CSS-first: sin tailwind.config.js. */
+@import "tailwindcss";
+@import "@fontsource-variable/archivo/wdth.css";
+
+/* Sistema de diseño de AforoYa. Cada token genera sus utilidades
+   (--color-papel → bg-papel, text-papel…) y queda como variable CSS. */
+@theme {
+  /* Tipografía: Archivo, la letra del equipo en el Sprint 2 de PRO3. */
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+
+  /* Tema claro: papel cálido y tinta verde muy oscura. */
+  --color-papel: #f4f1ea;
+  --color-papel-hondo: #e9e4d8;
+  --color-tinta: #14201a;
+  --color-tinta-suave: #4a5a51;
+  --color-linea: #d5cfc1;
+
+  /* Tema oscuro: el suelo de caucho de la sala a las siete de la tarde. */
+  --color-noche: #0b1510;
+  --color-noche-alta: #13231b;
+  --color-niebla: #eef2ec;
+  --color-niebla-suave: #b5c2b9;
+  --color-linea-noche: #26382d;
+
+  /* El semáforo. Los tonos -oscuro son para texto sobre papel (4.5:1). */
+  --color-verde: #2fd27a;
+  --color-verde-claro: #5ee39a;
+  --color-verde-oscuro: #0f6b38;
+  --color-ambar: #f5b700;
+  --color-ambar-oscuro: #7a5000;
+  --color-rojo: #e5484d;
+  --color-rojo-oscuro: #b0262b;
+
+  /* Espaciado con nombre para lo que se repite en toda la página. */
+  --spacing-seccion: 5rem;
+  --spacing-seccion-grande: 8rem;
+  --spacing-margen: 1.25rem;
+
+  /* Un corte propio en rem, como los de serie: móviles grandes. */
+  --breakpoint-xs: 30rem;
+
+  --radius-pastilla: 1.25rem;
+  --ease-salida: cubic-bezier(0.16, 1, 0.3, 1);
+
+}
+
+/* Utilidad propia para los titulares: Archivo ancha y muy negra. */
+@utility titular {
+  font-family: var(--font-display);
+  font-stretch: 118%;
+  font-weight: 850;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  text-wrap: balance;
+}
+
+/* Las partes del navegador que no dibujamos también llevan la marca. */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-papel font-sans text-tinta antialiased dark:bg-noche dark:text-niebla;
+    caret-color: var(--color-verde-oscuro);
+  }
+
+  ::selection {
+    background-color: var(--color-verde);
+    color: var(--color-noche);
+  }
+}
