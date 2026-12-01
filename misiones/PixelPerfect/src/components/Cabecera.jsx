@@ -1,4 +1,5 @@
 import Boton from "./Boton.jsx";
+import { IconoLuna, IconoSol } from "./Iconos.jsx";
 import Marca from "./Marca.jsx";
 
 const enlaces = [
@@ -8,7 +9,8 @@ const enlaces = [
   { href: "#planes", texto: "Para tu gimnasio" },
 ];
 
-export default function Cabecera() {
+export default function Cabecera({ tema, alternarTema }) {
+  const oscuro = tema === "oscuro";
   return (
     <header className="sticky top-0 z-10 border-b border-linea bg-papel/95 dark:border-linea-noche dark:bg-noche/95">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-margen py-3 md:px-8">
@@ -33,6 +35,15 @@ export default function Cabecera() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={alternarTema}
+            aria-label={oscuro ? "Cambiar a tema claro" : "Cambiar a tema oscuro"}
+            aria-pressed={oscuro}
+            className="grid size-11 place-items-center rounded-full text-tinta ring-1 ring-tinta/20 ring-inset transition-colors hover:bg-tinta/5 focus-visible:outline-3 focus-visible:outline-verde-oscuro dark:text-niebla dark:ring-niebla/25 dark:hover:bg-niebla/10 dark:focus-visible:outline-verde"
+          >
+            {oscuro ? <IconoSol className="size-5" /> : <IconoLuna className="size-5" />}
+          </button>
           <Boton href="#contacto" className="hidden px-5 text-sm whitespace-nowrap xs:inline-flex">
             Pide una demo
           </Boton>

@@ -7,8 +7,11 @@ import Portada from "./components/Portada.jsx";
 import Problema from "./components/Problema.jsx";
 import Semaforo from "./components/Semaforo.jsx";
 import TiraBarrio from "./components/TiraBarrio.jsx";
+import { useTema } from "./hooks/useTema.js";
 
 export default function App() {
+  const { tema, alternar } = useTema();
+
   return (
     <>
       <a
@@ -17,7 +20,7 @@ export default function App() {
       >
         Saltar al contenido
       </a>
-      <Cabecera />
+      <Cabecera tema={tema} alternarTema={alternar} />
       <main id="contenido">
         <Portada />
         <TiraBarrio />

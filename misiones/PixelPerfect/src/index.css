@@ -2,6 +2,10 @@
 @import "tailwindcss";
 @import "@fontsource-variable/archivo/wdth.css";
 
+/* Modo oscuro manual: dark: se activa con la clase .dark en <html>
+   (la pone useTema), no solo con la preferencia del sistema. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Sistema de diseño de AforoYa. Cada token genera sus utilidades
    (--color-papel → bg-papel, text-papel…) y queda como variable CSS. */
 @theme {
