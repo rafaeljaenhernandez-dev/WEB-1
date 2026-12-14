@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import CurvaDelDia from "@/components/CurvaDelDia";
-import SemaforoGrande from "@/components/SemaforoGrande";
+import PanelEnVivo from "@/components/PanelEnVivo";
 import TiempoAhora from "@/components/TiempoAhora";
 import { formatoHora } from "@/lib/aforo";
 import { leerGimnasio } from "@/lib/almacen";
@@ -43,12 +43,11 @@ export default async function FichaGimnasio({ params }: Props) {
       </p>
 
       <div className="mt-8 grid gap-6 xl:grid-cols-5">
-        <section
-          aria-label="Aforo ahora"
-          className="rounded-pastilla bg-noche p-6 text-niebla shadow-2xl shadow-noche/30 ring-1 ring-linea-noche sm:p-8 xl:col-span-3 dark:bg-noche-alta"
-        >
-          <SemaforoGrande estado={ficha} />
-        </section>
+        {/* La única hoja de cliente de la ficha: el resto es servidor. */}
+        <div className="xl:col-span-3">
+          {/* key: al pasar a otro gimnasio, panel nuevo (si no, useState guardaría el anterior). */}
+          <PanelEnVivo key={ficha.slug} inicial={ficha} />
+        </div>
 
         <section aria-labelledby="titulo-tiempo" className="rounded-pastilla bg-papel-hondo p-6 xl:col-span-2 dark:bg-noche-alta">
           <h2 id="titulo-tiempo" className="text-sm font-bold tracking-widest text-tinta-suave uppercase dark:text-niebla-suave">
