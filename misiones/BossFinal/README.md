@@ -2,6 +2,8 @@
 
 Misión M6 · Boss Final: Next.js, de Web Development I. *«Servidor y cliente, unidos por fin.»*
 
+**En producción (Vercel): https://m6-gilt.vercel.app**
+
 **AforoYa** es nuestro proyecto de Proyectos III: los tornos de un gimnasio cuentan quién entra y quién sale, y los socios ven el aforo en directo con un semáforo (verde, ámbar y rojo) antes de salir de casa. En la M5 hice su landing; en este Boss Final está la app: el barrio con el aforo de cada gimnasio, la ficha en directo de cada uno y **el API propio que reciben los tornos**.
 
 Está hecha con **Next.js 16 (App Router)**, React 19, TypeScript y Tailwind CSS v4, y junta lo de las misiones anteriores: `fetch` y estados de carga y error (M2), componentes, estado y efectos con limpieza (M3), un formulario validado con Zod (M4) y el sistema de diseño en `@theme` con modo oscuro (M5).
@@ -17,7 +19,7 @@ npm run dev        # http://localhost:3000
 npm run test:run   # los 80 tests, una vez
 ```
 
-`npm run build && npm start` la arranca en modo producción. No está desplegada: el bonus de Vercel no se ha hecho.
+`npm run build && npm start` la arranca en modo producción. La versión desplegada está en **https://m6-gilt.vercel.app** (★ bonus de Vercel): cada `git push` a `master` la vuelve a desplegar.
 
 Qué probar:
 
@@ -32,7 +34,7 @@ Qué probar:
 6. **`/demo`**: envía el formulario vacío, luego con errores y luego bien. La cuenta de solicitudes de arriba sube.
 7. El botón de la luna cambia a oscuro. Al recargar no se ve el parpadeo en claro (era el fallo del modo oscuro de la M5).
 
-> El aforo y las solicitudes viven en la memoria del servidor, como en los ejercicios de la U6: se pierden al reiniciarlo. La hora que cuenta es la de Madrid: entre las 00:00 y las 07:00 los gimnasios están cerrados y el torno responde 409.
+> El aforo y las solicitudes viven en la memoria del servidor, como en los ejercicios de la U6: se pierden al reiniciarlo. En Vercel, además, cada instancia tiene su propia memoria, así que la cuenta puede reiniciarse o no coincidir entre dos peticiones (lo avisa el PDF de la U6). La hora que cuenta es la de Madrid: entre las 00:00 y las 07:00 los gimnasios están cerrados y el torno responde 409.
 
 ## Rutas y layouts
 
@@ -137,7 +139,7 @@ Mis prompts e instrucciones (tal cual):
 - *«que info tienes del enunciado de la m6 de web1»*
 - Pegué el enunciado de la M6 de la WebI Arena y escribí: *«ten en cuenta esto y vamos a ello mismo metodo que con las anteriores misiones»*
 - A sus preguntas respondí: tema **AforoYa**, modo **como en la M5** (el agente lo hace por fases y me lo explica) y extras **tests con Vitest y Vercel**.
-- A mitad cambié de idea sobre Vercel: *«no la despliegues en vercel si no es necesario ni suma muchos puntos»*. Por eso no está desplegada.
+- A mitad cambié de idea sobre Vercel: *«no la despliegues en vercel si no es necesario ni suma muchos puntos»*. Al terminar volví a pedirlo: *«y subemelo a mi vercel»*. La importé yo en vercel.com con el Root Directory `misiones/BossFinal`.
 
 Qué hizo el agente, por fases (cada fila es un commit):
 
@@ -150,6 +152,7 @@ Qué hizo el agente, por fases (cada fila es un commit):
 | 5 | `/demo` con Server Action, Zod, `useActionState`, `useFormStatus` y `revalidatePath` |
 | 6 | Los 80 tests con Vitest y React Testing Library |
 | 7 | Este README y la fila en el README principal |
+| 8 | Despliegue en Vercel: ESLint 9, `vercel.json` y la URL de producción en este README |
 
 **Dónde se equivocó el agente y cómo se detectó.** Esto es lo que salió mal por el camino y con qué se vio. Casi todo lo detectaron las comprobaciones que el agente ejecutaba al terminar cada fase (ESLint, `curl`, capturas y tests):
 
@@ -163,6 +166,7 @@ Qué hizo el agente, por fases (cada fila es un commit):
 8. **La barra lateral desfasada** (100 % frente a 90 %). Se vio en una **captura de pantalla** de la ficha; se arregló con `router.refresh()`.
 9. **Tests de componente sin limpiar** entre ellos: 5 fallaban con *multiple elements found*. RTL solo limpia sola si Vitest tiene `globals: true`; se añadió `cleanup()` en `setupTests.ts`.
 10. **Dependencias en conflicto.** Vitest 5 no aceptaba el `@types/node@^20` que deja la plantilla. En vez de forzar la instalación (`--force`) se subió a `^24`, la versión de Node del equipo.
+11. **El primer despliegue en Vercel falló** con *No Output Directory named "public" found*: Vercel había tomado el proyecto como sitio estático («Other») y no como Next.js. Se vio en el **log de Vercel**. El agente comprobó antes que el código compilaba en un clon limpio del repositorio (así el fallo no era del código) y lo arregló con un `vercel.json` con `"framework": "nextjs"`. De paso se bajó ESLint a la versión 9, que es la que aceptan los plugins de `eslint-config-next`, para quitar los avisos del log.
 
 Cómo se verificó:
 
@@ -171,6 +175,7 @@ Cómo se verificó:
 - Con un navegador controlado por script (Playwright con Edge) se hicieron capturas de las 6 páginas a 360, 768 y 1280 px en claro y oscuro: en las 36, sin scroll horizontal. Se pulsaron los botones del torno, se mandaron pasos por `curl` con la ficha abierta (el panel los recogió en la siguiente consulta), se navegó entre fichas con la barra lateral y se envió el formulario vacío, con errores y bien.
 - Los únicos errores de consola son los esperados: el 404 de la página que no existe y el error de servidor de Gym Tetuán, que es el que recoge `error.tsx`.
 - Los 80 tests pasan, y se comprobó que dos de ellos se ponen en rojo si se rompe lo que prueban (ver Tests).
+- En producción (https://m6-gilt.vercel.app) se comprobó con `curl` que las páginas dan 200 y la de un gimnasio inexistente 404, que el API responde 200, 201, 400, 404 y 503 igual que en local y que el tiempo de Open-Meteo llega por streaming.
 
 ## Autopsia
 
