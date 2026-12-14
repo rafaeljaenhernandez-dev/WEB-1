@@ -23,3 +23,13 @@ export function clasesBoton(variante: keyof typeof variantes = "primario", extra
 // El foco visible, igual en todos los controles.
 export const foco =
   "focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-verde-oscuro dark:focus-visible:outline-verde";
+
+// Clases de cada luz, escritas enteras: Tailwind solo genera las clases que
+// encuentra literalmente en el código (`bg-${luz}` no saldría nunca).
+// "apagado" es para cerrado o sin datos.
+export const clasesLuz = {
+  verde: { lampara: "bg-verde", texto: "text-verde-oscuro dark:text-verde" },
+  ambar: { lampara: "bg-ambar", texto: "text-ambar-oscuro dark:text-ambar" },
+  rojo: { lampara: "bg-rojo", texto: "text-rojo-oscuro dark:text-rojo" },
+  apagado: { lampara: "bg-apagado", texto: "text-tinta-suave dark:text-niebla-suave" },
+};
