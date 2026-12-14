@@ -2,9 +2,10 @@ import EnlaceLateral from "@/components/EnlaceLateral";
 import { PuntoLuz, textoEstado } from "@/components/Luz";
 import { leerGimnasios } from "@/lib/almacen";
 
-// El aforo cambia a cada minuto y con cada paso por el torno: todo lo que
-// cuelga de /gimnasios se renderiza en el servidor en cada petición (SSR).
-export const dynamic = "force-dynamic";
+// Sin `export const dynamic = "force-dynamic"`: forzaría no-store en todos los
+// fetch de la ruta y anularía el revalidate del tiempo de la ficha. No hace
+// falta: la lista lee searchParams y la ficha es una ruta dinámica sin
+// generateStaticParams, así que las dos ya se renderizan en cada petición (ƒ).
 
 // Layout anidado de /gimnasios: envuelve la lista y cada ficha. Al navegar
 // entre gimnasios no se vuelve a montar, así que la barra lateral no

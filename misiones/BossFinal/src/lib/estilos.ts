@@ -26,10 +26,10 @@ export const foco =
 
 // Clases de cada luz, escritas enteras: Tailwind solo genera las clases que
 // encuentra literalmente en el código (`bg-${luz}` no saldría nunca).
-// "apagado" es para cerrado o sin datos.
+// "apagado" es para cerrado o sin datos. brillo: color puro, para fondos oscuros.
 export const clasesLuz = {
-  verde: { lampara: "bg-verde", texto: "text-verde-oscuro dark:text-verde" },
-  ambar: { lampara: "bg-ambar", texto: "text-ambar-oscuro dark:text-ambar" },
-  rojo: { lampara: "bg-rojo", texto: "text-rojo-oscuro dark:text-rojo" },
-  apagado: { lampara: "bg-apagado", texto: "text-tinta-suave dark:text-niebla-suave" },
+  verde: { lampara: "bg-verde", texto: "text-verde-oscuro dark:text-verde", brillo: "text-verde" },
+  ambar: { lampara: "bg-ambar", texto: "text-ambar-oscuro dark:text-ambar", brillo: "text-ambar" },
+  rojo: { lampara: "bg-rojo", texto: "text-rojo-oscuro dark:text-rojo", brillo: "text-rojo" },
+  apagado: { lampara: "bg-apagado", texto: "text-tinta-suave dark:text-niebla-suave", brillo: "text-niebla-suave" },
 };

@@ -82,3 +82,7 @@ export const gimnasios: Gimnasio[] = [
     curva: deformar(0.95, -2),
   },
 ];
+
+export function existeGimnasio(slug: string): boolean {
+  return gimnasios.some((g) => g.slug === slug);
+}
