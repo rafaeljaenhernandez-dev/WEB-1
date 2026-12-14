@@ -138,8 +138,7 @@ Mis prompts e instrucciones (tal cual):
 
 - *«que info tienes del enunciado de la m6 de web1»*
 - Pegué el enunciado de la M6 de la WebI Arena y escribí: *«ten en cuenta esto y vamos a ello mismo metodo que con las anteriores misiones»*
-- A sus preguntas respondí: tema **AforoYa**, modo **como en la M5** (el agente lo hace por fases y me lo explica) y extras **tests con Vitest y Vercel**.
-- A mitad cambié de idea sobre Vercel: *«no la despliegues en vercel si no es necesario ni suma muchos puntos»*. Al terminar volví a pedirlo: *«y subemelo a mi vercel»*. La importé yo en vercel.com con el Root Directory `misiones/BossFinal`.
+- DIJE: tema **AforoYa**, modo **como en la M5** (el agente lo hace por fases y me lo explica) y extras **tests con Vitest y Vercel**.
 
 Qué hizo el agente, por fases (cada fila es un commit):
 
