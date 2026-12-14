@@ -1,0 +1,81 @@
+/* Tailwind v4, configuración CSS-first: sin tailwind.config.ts (U5 y U6). */
+@import "tailwindcss";
+@import "@fontsource-variable/archivo/wdth.css";
+
+/* Modo oscuro manual: dark: se activa con la clase .dark en <html>.
+   La pone un script del layout raíz antes de pintar y luego BotonTema. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Sistema de diseño de AforoYa, el mismo de la landing de la M5. */
+@theme {
+  /* Una sola familia: Archivo. Los titulares la estiran con la utilidad titular. */
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+
+  /* Tema claro: papel cálido y tinta verde muy oscura. */
+  --color-papel: #f4f1ea;
+  --color-papel-hondo: #e9e4d8;
+  --color-tinta: #14201a;
+  --color-tinta-suave: #4a5a51;
+  --color-linea: #d5cfc1;
+
+  /* Tema oscuro. */
+  --color-noche: #0b1510;
+  --color-noche-alta: #13231b;
+  --color-niebla: #eef2ec;
+  --color-niebla-suave: #b5c2b9;
+  --color-linea-noche: #26382d;
+
+  /* El semáforo. Los tonos -oscuro son para texto sobre papel (4.5:1). */
+  --color-verde: #2fd27a;
+  --color-verde-claro: #5ee39a;
+  --color-verde-oscuro: #0f6b38;
+  --color-ambar: #f5b700;
+  --color-ambar-oscuro: #7a5000;
+  --color-rojo: #e5484d;
+  --color-rojo-oscuro: #b0262b;
+  /* Nuevo en la M6: sin datos (gimnasio cerrado o con los tornos caídos). */
+  --color-apagado: #8a948e;
+
+  /* Espaciado con nombre para lo que se repite en toda la app. */
+  --spacing-seccion: 5rem;
+  --spacing-margen: 1.25rem;
+  --spacing-lateral: 17rem;
+
+  --breakpoint-xs: 30rem;
+
+  --radius-pastilla: 1.25rem;
+  --ease-salida: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-entrada: entrada 700ms var(--ease-salida) both;
+
+  @keyframes entrada {
+    from {
+      opacity: 0;
+      transform: translateY(1rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Titulares: Archivo ancha y muy negra. */
+@utility titular {
+  font-stretch: 118%;
+  font-weight: 850;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  text-wrap: balance;
+}
+
+@layer base {
+  body {
+    @apply bg-papel font-sans text-tinta antialiased dark:bg-noche dark:text-niebla;
+  }
+
+  ::selection {
+    background-color: var(--color-verde);
+    color: var(--color-noche);
+  }
+}
