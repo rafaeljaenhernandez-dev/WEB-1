@@ -19,6 +19,7 @@ Cada proyecto está en su propia carpeta, con su código y su propio README.
 | ⚛️ M3 · Reactor Core | [misiones/ReactCore/](misiones/ReactCore/) · [README](misiones/ReactCore/README.md) | **Entrega de la M3.** La Pokédex de la M2 reconstruida en React 19: componentes con props, estado mínimo y derivado, `useEffect` con limpieza, listas con `key` estable y dos hooks propios (`useFetch` y `useLocalStorage`). Novedad: *Mi equipo* de 6 Pokémon que se guarda al recargar. |
 | 🎮 M4 · Full Contact Forms | [misiones/FullContactForms/](misiones/FullContactForms/) · [README](misiones/FullContactForms/README.md) | **Entrega de la M4.** Inscripción de equipos al torneo de esports de la U-tad: formulario accesible con React Hook Form y un esquema Zod (refinamientos y mensajes propios), lista de inscritos con TanStack Query (`useQuery` por juego, `useMutation` para inscribir y dar de baja, con invalidación) contra un API de json-server. Bonus: la respuesta del API se valida con `safeParse` y descarta un equipo corrupto. |
 | 🚦 M5 · Pixel Perfect | [misiones/PixelPerfect/](misiones/PixelPerfect/) · [README](misiones/PixelPerfect/README.md) | **Entrega de la M5.** Landing page de AforoYa (aforo de gimnasios en directo con un semáforo) maquetada con Tailwind CSS v4: configuración CSS-first con `@theme` y tokens propios, mobile-first (360, 768 y 1280 px), Flex y Grid, modo oscuro con `dark:` y botón. Bonus: animación de entrada con `@keyframes` registrada en `@theme`. |
+| 🏁 M6 · Boss Final: Next.js | [misiones/BossFinal/](misiones/BossFinal/) · [README](misiones/BossFinal/README.md) | **Entrega de la M6.** AforoYa en directo con Next.js 16 (App Router): layout anidado con el barrio, ruta dinámica `/gimnasios/[slug]` con `loading`, `error` y 404, Server Components que leen el aforo en el servidor y el tiempo de Open-Meteo con `revalidate`, un API propio para los tornos (`GET` y `POST` con 201, 400, 404, 409 y 503) consumido por el panel en vivo, y un formulario con Server Action y Zod. Puntos extra U7: 80 tests con Vitest y React Testing Library. |
 
 ## Trabajo de clase
 
@@ -60,14 +61,23 @@ WEB-1/
 │   │   │   ├── hooks/        useFetch y useLocalStorage
 │   │   │   └── datos/        PokeAPI, caché y transformación (sin React)
 │   │   └── README.md
-│   └── FullContactForms/     M4 · Full Contact Forms (torneo U-tad: RHF + Zod + TanStack Query)
-│       ├── index.html
+│   ├── FullContactForms/     M4 · Full Contact Forms (torneo U-tad: RHF + Zod + TanStack Query)
+│   │   ├── index.html
+│   │   ├── package.json
+│   │   ├── db.json           datos del API (json-server)
+│   │   ├── src/
+│   │   │   ├── components/   FormularioInscripcion, Campo, ListaEquipos, TarjetaEquipo…
+│   │   │   ├── hooks/        useEquipos: useQuery y useMutation
+│   │   │   └── datos/        esquemas Zod, servicios del API y catálogo de juegos
+│   │   └── README.md
+│   └── BossFinal/            M6 · Boss Final (AforoYa en directo, Next.js 16)
 │       ├── package.json
-│       ├── db.json           datos del API (json-server)
+│       ├── next.config.ts
+│       ├── vitest.config.mts
 │       ├── src/
-│       │   ├── components/   FormularioInscripcion, Campo, ListaEquipos, TarjetaEquipo…
-│       │   ├── hooks/        useEquipos: useQuery y useMutation
-│       │   └── datos/        esquemas Zod, servicios del API y catálogo de juegos
+│       │   ├── app/          rutas: /, /gimnasios, /gimnasios/[slug], /demo y el API en api/
+│       │   ├── components/   PanelEnVivo, FormularioDemo, SemaforoGrande, CurvaDelDia…
+│       │   └── lib/          semáforo, catálogo, almacén en memoria, tiempo y esquema Zod
 │       └── README.md
 └── trabajo-de-clase/
     └── mi-app/               React + Vite (ejercicios del cuaderno 3)
@@ -93,3 +103,5 @@ WEB-1/
   Para los demás es igual, con `cd misiones/ReactCore` o `cd trabajo-de-clase/mi-app`.
 
   La M4 (`misiones/FullContactForms/`) necesita además su API: `npm run api` en otra terminal antes de `npm run dev`.
+
+- **Con Next.js** (`misiones/BossFinal/`): igual, con `cd misiones/BossFinal`, `npm install` y `npm run dev`, pero se abre en http://localhost:3000. Los tests se pasan con `npm run test:run`.

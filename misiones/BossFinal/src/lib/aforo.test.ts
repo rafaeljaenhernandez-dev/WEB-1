@@ -42,7 +42,7 @@ describe("luzDe", () => {
     [79, "ambar"],
     [80, "rojo"],
     [100, "rojo"],
-  ])("con un %i %% da %s", (valor, luz) => {
+  ])("con un %i por ciento da %s", (valor, luz) => {
     expect(luzDe(valor)).toBe(luz);
   });
 });

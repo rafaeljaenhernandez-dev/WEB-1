@@ -14,7 +14,7 @@ describe("describirTiempo", () => {
     [61, "Lluvia", "mas"],
     [73, "Nieve", "mas"],
     [95, "Tormenta", "mas"],
-  ])("el código %i es %s y hace que vaya %s gente", (codigo, texto, efecto) => {
+  ])("el código %i es %s (efecto en el aforo: %s)", (codigo, texto, efecto) => {
     expect(describirTiempo(codigo)).toEqual({ texto, efecto });
   });
 
