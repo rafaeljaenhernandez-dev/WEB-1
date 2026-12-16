@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La tarjeta holográfica</title>
+    <link rel="stylesheet" href="../comun.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="panel">
+      <header class="topbar"><span>MISIÓN 3</span><span>cuaderno 1, nivel 2</span></header>
+      <main class="contenido">
+        <h1>🪪 La tarjeta holográfica</h1>
+        <p class="meta">Pasa el ratón por la tarjeta, escribe tu nombre, cambia de tema (botón o →) y busca el secreto (tecla <kbd>h</kbd>). Doble clic en la tarjeta alterna el lema.</p>
+
+        <div class="zona">
+          <article id="tarjeta" class="tarjeta tema-aurora">
+            <p class="cargo">Ingeniería del Software · U-tad</p>
+            <h2 id="nombre">Tu nombre</h2>
+            <p id="lema" class="lema">Construyendo la web, nodo a nodo.</p>
+            <p id="visitas" class="visitas">Visitas holográficas: 0</p>
+          </article>
+
+          <div class="mandos">
+            <input id="entrada-nombre" placeholder="Escribe tu nombre" />
+            <button id="cambiar-tema" type="button">🎨 Cambiar tema</button>
+            <p id="tema-actual" class="meta">Tema: aurora</p>
+          </div>
+        </div>
+      </main>
+      <footer class="pie"><span>U1 · Introducción a JavaScript</span><span>U-tad · Web Development I</span></footer>
+    </div>
+  </body>
+</html>

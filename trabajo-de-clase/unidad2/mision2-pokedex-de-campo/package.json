@@ -1,0 +1,8 @@
+{
+  "name": "pokedex-de-campo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node main.js"
+  }
+}

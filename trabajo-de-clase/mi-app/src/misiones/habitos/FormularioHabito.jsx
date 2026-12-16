@@ -16,6 +16,7 @@ export default function FormularioHabito({ onAnadir }) {
     <form className="habitos-formulario" onSubmit={manejarEnvio}>
       <input
         type="text"
+        aria-label="Nuevo hábito"
         placeholder="Nuevo hábito, p. ej. «Salir a correr»"
         value={texto}
         onChange={(evento) => setTexto(evento.target.value)}

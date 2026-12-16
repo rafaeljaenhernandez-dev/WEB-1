@@ -1,0 +1,37 @@
+{
+  "name": "cuaderno4-ejercicios",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Ejercicios de clase de la Unidad 4: formularios con React Hook Form y Zod, y peticiones HTTP con TanStack Query.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "laboratorio": "node src/nivel1/laboratorio.js",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.7",
+    "@tanstack/react-query": "^5.107.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.92.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@vitejs/plugin-react": "^6.3.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "jsdom": "^31.3.0",
+    "oxlint": "^1.94.0",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.2"
+  }
+}

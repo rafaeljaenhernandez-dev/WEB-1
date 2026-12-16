@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tokens de PulseBoard (y los de Aurora UI que reutilizan sus componentes) */
+@theme {
+  --color-aurora-50: oklch(0.97 0.02 175);
+  --color-aurora-100: oklch(0.93 0.05 175);
+  --color-aurora-200: oklch(0.87 0.09 175);
+  --color-aurora-300: oklch(0.8 0.12 175);
+  --color-aurora-400: oklch(0.72 0.14 175);
+  --color-aurora-500: oklch(0.64 0.14 178);
+  --color-aurora-600: oklch(0.55 0.12 180);
+  --color-aurora-700: oklch(0.46 0.1 182);
+  --color-fondo: oklch(0.985 0.003 250);
+  --color-noche: oklch(0.17 0.02 260);
+  --color-noche-alta: oklch(0.22 0.025 260);
+  --color-borde-noche: oklch(0.3 0.025 260);
+  --font-display: "Trebuchet MS", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 1rem;
+  --spacing-sidebar: 16rem;
+}

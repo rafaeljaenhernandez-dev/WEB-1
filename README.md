@@ -25,7 +25,13 @@ Cada proyecto está en su propia carpeta, con su código y su propio README.
 
 | Proyecto | Carpeta | Descripción |
 |----------|---------|-------------|
-| ⚛️ mi-app · Primeros pasos con React | [trabajo-de-clase/mi-app/](trabajo-de-clase/mi-app/) · [README](trabajo-de-clase/mi-app/README.md) | Proyecto de React + Vite para los ejercicios del cuaderno 3. **1.1 La tripulación**: componente `FichaTripulante` con props y un valor por defecto, y las fichas de la tripulación en una cuadrícula. |
+| 🟨 Unidad 1 · JavaScript | [trabajo-de-clase/unidad1/](trabajo-de-clase/unidad1/) · [README](trabajo-de-clase/unidad1/README.md) | Ejercicios del cuaderno 1 en JavaScript puro: los cuatro «Ahora tú» (coerción, entradas, precio justo y cuenta atrás), la forja de claves, la tarjeta holográfica y el reto jefe Caza al bug. |
+| 🟧 Unidad 2 · JavaScript avanzado | [trabajo-de-clase/unidad2/](trabajo-de-clase/unidad2/) · [README](trabajo-de-clase/unidad2/README.md) | Ejercicios del cuaderno 2: inmutabilidad, desestructuración, `Map`/`Set` y event loop; Aurora FM, la Pokédex de campo asíncrona, la migración a TypeScript y el reto jefe Atlas multiverso (Vite + TS). |
+| ⚛️ mi-app · Primeros pasos con React | [trabajo-de-clase/mi-app/](trabajo-de-clase/mi-app/) · [README](trabajo-de-clase/mi-app/README.md) | Proyecto de React + Vite para los ejercicios del cuaderno 3. **1.1 La tripulación**, **1.2 Esclusa**, **1.3 Ranking**, el aplausómetro, las misiones Trivial, Hábitos y Videoclub, y el reto jefe **Memoria Cósmica** (`useReducer`), en un menú. |
+| 🟦 Unidad 4 · Formularios y HTTP | [trabajo-de-clase/unidad4/](trabajo-de-clase/unidad4/) · [README](trabajo-de-clase/unidad4/README.md) | Ejercicios del cuaderno 4: Zod, React Hook Form, `fetch` con `respuesta.ok`, las misiones HackU-tad, TiendaLab y Ágora (TanStack Query) y el reto jefe Mission Control con json-server. |
+| 🟪 Unidad 5 · Tailwind CSS | [trabajo-de-clase/unidad5/](trabajo-de-clase/unidad5/) · [README](trabajo-de-clase/unidad5/README.md) | Ejercicios del cuaderno 5 con Tailwind v4: el botón, el traductor, la tarjeta y la alerta; la landing Lumen, la galería DevFolio, la librería Aurora UI y el reto jefe PulseBoard. |
+| ⬛ Unidad 6 · Next.js | [trabajo-de-clase/unidad6/cuaderno6/](trabajo-de-clase/unidad6/cuaderno6/) · [README](trabajo-de-clase/unidad6/cuaderno6/README.md) | Ejercicios del cuaderno 6 en un proyecto Next.js 16: rutas, layouts, rutas dinámicas y `loading.tsx`; Operación Portfolio, el bazar galáctico, el libro de visitas (Server Action y Route Handler) y el reto jefe La Gaceta. |
+| 🧪 Unidad 7 · Testing | [trabajo-de-clase/unidad7/](trabajo-de-clase/unidad7/README.md) | Ejercicios 1-9 de Vitest y Testing Library sobre mi-app (U3) y el proyecto de la U4, y el reto de la regresión documentada en Mission Control. |
 
 ## Estructura
 
@@ -80,6 +86,12 @@ WEB-1/
 │       │   └── lib/          semáforo, catálogo, almacén en memoria, tiempo y esquema Zod
 │       └── README.md
 └── trabajo-de-clase/
+    ├── unidad1/              ejercicios del cuaderno 1 (JavaScript puro)
+    ├── unidad2/              ejercicios del cuaderno 2 (Node, módulos, Vite + TypeScript)
+    ├── unidad4/              ejercicios del cuaderno 4 (RHF, Zod, TanStack Query)
+    ├── unidad5/              ejercicios del cuaderno 5 (Tailwind CSS v4)
+    ├── unidad6/cuaderno6/    ejercicios del cuaderno 6 (Next.js 16)
+    ├── unidad7/              índice de los tests de la U7 (viven en mi-app y unidad4)
     └── mi-app/               React + Vite (ejercicios del cuaderno 3)
         ├── index.html
         ├── package.json

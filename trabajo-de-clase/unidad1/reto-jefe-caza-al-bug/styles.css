@@ -1,0 +1,38 @@
+.marcador {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.tablero {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  max-width: 360px;
+  margin: 1.2rem 0;
+}
+
+.casilla {
+  aspect-ratio: 1;
+  font-size: 2.6rem;
+  background: var(--card);
+  border: 2px solid var(--line);
+  color: inherit;
+  transition: transform 0.1s;
+}
+
+.casilla:active {
+  transform: scale(0.94);
+}
+
+.casilla.con-bug {
+  background: #ffe9c7;
+}
+
+.casilla.dorado {
+  background: #fff3a6;
+  box-shadow: 0 0 14px #f5c400;
+}
+
+.mensaje {
+  font-weight: 600;
+}

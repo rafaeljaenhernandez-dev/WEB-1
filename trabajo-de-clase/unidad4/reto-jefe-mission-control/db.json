@@ -1,0 +1,7 @@
+{
+  "tareas": [
+    { "id": "a1f3", "titulo": "Reservar el aula magna para la charla", "responsable": "Lucía", "prioridad": 3, "estado": "pendiente" },
+    { "id": "b7c2", "titulo": "Diseñar el cartel de la game jam", "responsable": "Marcos", "prioridad": 2, "estado": "en-curso" },
+    { "id": "c9d4", "titulo": "Pedir presupuesto de las camisetas", "responsable": "Rafa", "prioridad": 1, "estado": "hecha" }
+  ]
+}

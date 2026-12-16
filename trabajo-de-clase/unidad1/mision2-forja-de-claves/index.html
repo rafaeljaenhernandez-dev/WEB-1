@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La forja de claves</title>
+    <link rel="stylesheet" href="../comun.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="panel">
+      <header class="topbar"><span>MISIÓN 2</span><span>cuaderno 1, nivel 2</span></header>
+      <main class="contenido">
+        <h1>🔐 La forja de claves</h1>
+        <p class="meta">Generador de contraseñas con longitud y materiales configurables.</p>
+
+        <section class="forja">
+          <label>Longitud (4–32) <input id="longitud" type="number" min="4" max="32" value="12" /></label>
+          <label><input id="numeros" type="checkbox" checked /> Cifras</label>
+          <label><input id="simbolos" type="checkbox" /> Símbolos</label>
+          <button id="forjar" type="button">⚒️ Forjar clave</button>
+        </section>
+
+        <p id="clave" class="clave">—</p>
+        <p id="temple" class="temple"></p>
+        <p id="aviso" class="aviso"></p>
+
+        <h2>Últimas claves</h2>
+        <ol id="historial" class="historial"></ol>
+      </main>
+      <footer class="pie"><span>U1 · Introducción a JavaScript</span><span>U-tad · Web Development I</span></footer>
+    </div>
+  </body>
+</html>

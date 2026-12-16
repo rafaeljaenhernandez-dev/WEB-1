@@ -1,0 +1,56 @@
+.forja {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.forja input[type="number"] {
+  width: 5rem;
+}
+
+.clave {
+  font-family: Consolas, monospace;
+  font-size: 1.5rem;
+  background: var(--navy);
+  color: #fff;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  word-break: break-all;
+}
+
+.temple {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.temple:empty {
+  display: none;
+}
+
+.debil {
+  background: var(--error-bg);
+  color: var(--error);
+}
+
+.aceptable {
+  background: #fff2d6;
+  color: #8a5a00;
+}
+
+.legendaria {
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+
+.aviso {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.historial {
+  font-family: Consolas, monospace;
+  color: var(--muted);
+}

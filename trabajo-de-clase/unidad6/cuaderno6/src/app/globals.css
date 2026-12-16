@@ -1,0 +1,7 @@
+/* Tailwind v4, configuración CSS-first: sin tailwind.config.ts */
+@import "tailwindcss";
+
+@theme {
+  --color-base: #0f172a;
+  --color-acento: #f97316;
+}

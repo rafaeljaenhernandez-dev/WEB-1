@@ -1,0 +1,25 @@
+ RUN  v5.1.2 WEB-1/trabajo-de-clase/unidad4/reto-jefe-mission-control
+ ❯ src/services/tareas.regresion.test.js (1 test | 1 failed) 8ms
+   ❯ regresión · tareas que no cumplen las reglas del formulario (1)
+     × una tarea con responsable «X» y título «Pan» no tumba la lista 6ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  src/services/tareas.regresion.test.js > regresión · tareas que no cumplen las reglas del formulario > una tarea con responsable «X» y título «Pan» no tumba la lista
+AssertionError: promise rejected "ErrorApi: El servidor devolvió datos con … { tipo: '…' }" instead of resolving
+ ❯ src/services/tareas.regresion.test.js:24:34
+     22|     vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ ok: true, statu…
+     23|
+     24|     await expect(obtenerTareas()).resolves.toHaveLength(2);
+       |                                  ^
+     25|   });
+     26| });
+Caused by: ErrorApi: El servidor devolvió datos con un formato inesperado.
+ ❯ validar src/services/tareas.js:34:13
+ ❯ obtenerTareas src/services/tareas.js:43:10
+ ❯ src/services/tareas.regresion.test.js:24:5
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { tipo: 'datos' }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  12:33:17
+   Duration  1.35s (environment 71%, setup 16%, import 9%, transform 4%, tests 1%)

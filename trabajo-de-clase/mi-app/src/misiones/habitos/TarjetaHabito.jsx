@@ -7,7 +7,7 @@ export default function TarjetaHabito({ habito, onMarcar, onEliminar }) {
         <p className="habito-racha">🔥 Racha: {habito.racha} {habito.racha === 1 ? "día" : "días"}</p>
       </div>
       <div className="habito-botones">
-        <button onClick={() => onMarcar(habito.id)}>{habito.hechoHoy ? "✔ Hecho" : "Hecho hoy"}</button>
+        <button onClick={() => onMarcar(habito.id)} aria-pressed={habito.hechoHoy}>{habito.hechoHoy ? "✔ Hecho" : "Hecho hoy"}</button>
         <button onClick={() => onEliminar(habito.id)}>Eliminar</button>
       </div>
     </li>

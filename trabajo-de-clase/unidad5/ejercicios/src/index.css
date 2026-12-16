@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Modo oscuro por clase en <html> (Misión 1 · Lumen) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tokens de Aurora UI (Misión 3) */
+@theme {
+  --color-aurora-50: oklch(0.97 0.02 175);
+  --color-aurora-100: oklch(0.93 0.05 175);
+  --color-aurora-200: oklch(0.87 0.09 175);
+  --color-aurora-300: oklch(0.8 0.12 175);
+  --color-aurora-400: oklch(0.72 0.14 175);
+  --color-aurora-500: oklch(0.64 0.14 178);
+  --color-aurora-600: oklch(0.55 0.12 180);
+  --color-aurora-700: oklch(0.46 0.1 182);
+  --font-display: "Trebuchet MS", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 1.25rem;
+}

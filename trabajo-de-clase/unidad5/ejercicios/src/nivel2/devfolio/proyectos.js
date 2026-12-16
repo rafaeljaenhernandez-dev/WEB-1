@@ -1,0 +1,51 @@
+// Datos de la galería: los proyectos de la asignatura
+export const PROYECTOS = [
+  {
+    id: "oraculo",
+    titulo: "El Oráculo",
+    descripcion: "Primera web en JavaScript puro: preguntas, respuestas aleatorias y DOM a mano.",
+    imagen: "https://picsum.photos/seed/oraculo/600/400",
+    etiquetas: ["JavaScript", "DOM"],
+    url: "#oraculo",
+  },
+  {
+    id: "pokedex",
+    titulo: "Pokédex de campo",
+    descripcion: "Peticiones a la PokéAPI con caché, Promise.all y AbortController.",
+    imagen: "https://picsum.photos/seed/pokedex/600/400",
+    etiquetas: ["JavaScript", "Async"],
+    url: "#pokedex",
+  },
+  {
+    id: "atlas",
+    titulo: "Atlas multiverso",
+    descripcion: "SPA en Vite y TypeScript con la Rick and Morty API y favoritos persistentes.",
+    imagen: "https://picsum.photos/seed/atlas/600/400",
+    etiquetas: ["TypeScript", "Vite"],
+    url: "#atlas",
+  },
+  {
+    id: "memoria",
+    titulo: "Memoria Cósmica",
+    descripcion: "Juego de parejas en React con useReducer, efectos con limpieza y récords.",
+    imagen: "https://picsum.photos/seed/memoria/600/400",
+    etiquetas: ["React", "useReducer"],
+    url: "#memoria",
+  },
+  {
+    id: "mission",
+    titulo: "Mission Control",
+    descripcion: "Gestor de tareas con React Hook Form, Zod y TanStack Query contra json-server.",
+    imagen: "https://picsum.photos/seed/mission/600/400",
+    etiquetas: ["React", "TanStack Query"],
+    url: "#mission",
+  },
+  {
+    id: "lumen",
+    titulo: "Lumen",
+    descripcion: "Landing responsive con modo oscuro, solo con utilidades de Tailwind v4.",
+    imagen: "https://picsum.photos/seed/lumen/600/400",
+    etiquetas: ["Tailwind", "React"],
+    url: "#lumen",
+  },
+];

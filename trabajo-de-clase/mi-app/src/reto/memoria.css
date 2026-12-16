@@ -1,0 +1,47 @@
+.niveles {
+  margin-bottom: 16px;
+}
+
+.niveles button.activo {
+  background: var(--acento);
+  color: var(--panel);
+}
+
+.tablero-memoria {
+  display: grid;
+  gap: 10px;
+  max-width: 560px;
+  margin: 16px 0;
+}
+
+.carta {
+  aspect-ratio: 1;
+  font-size: 2rem !important;
+  padding: 0 !important;
+  background: linear-gradient(135deg, #1b1f4b, #3b2a6b) !important;
+  color: #cfc6ff !important;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.carta.arriba {
+  background: var(--panel) !important;
+  transform: rotateY(180deg) scaleX(-1);
+}
+
+.carta.resuelta {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.marcador-memoria {
+  font-size: 1.1rem;
+}
+
+.victoria {
+  margin: 12px 0 20px;
+}
+
+.victoria input {
+  padding: 9px 12px;
+  margin-right: 8px;
+}

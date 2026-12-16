@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas multiverso</title>
+  </head>
+  <body>
+    <header class="cabecera">
+      <h1>🌀 Atlas multiverso</h1>
+      <form id="buscador" class="buscador">
+        <input id="texto" name="texto" placeholder="Busca un personaje: rick, morty, birdperson…" autocomplete="off" />
+        <button type="submit">Buscar</button>
+      </form>
+    </header>
+
+    <main class="contenido">
+      <p id="estado" class="estado" role="status">Escribe un nombre y pulsa Buscar.</p>
+      <section id="resultados" class="rejilla" aria-label="Resultados"></section>
+      <nav id="paginacion" class="paginacion" hidden>
+        <button id="anterior" type="button">← Anterior</button>
+        <span id="pagina"></span>
+        <button id="siguiente" type="button">Siguiente →</button>
+      </nav>
+
+      <section class="laterales">
+        <article class="caja">
+          <h2>⭐ Favoritos</h2>
+          <ol id="favoritos" class="favoritos"></ol>
+        </article>
+        <article class="caja">
+          <h2>📊 Estadísticas</h2>
+          <button id="ver-estadisticas" type="button">Ver estadísticas de la búsqueda</button>
+          <div id="estadisticas"></div>
+        </article>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

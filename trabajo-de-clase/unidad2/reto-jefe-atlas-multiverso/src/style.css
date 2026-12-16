@@ -1,0 +1,160 @@
+:root {
+  --fondo: #0d1b1e;
+  --panel: #13292d;
+  --verde: #97ce4c;
+  --cian: #44c3d4;
+  --texto: #e8f3f1;
+  --suave: #9bb5b1;
+  --error: #ff7b7b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 0%, #1d4b45, var(--fondo) 60%);
+  color: var(--texto);
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+.cabecera {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.cabecera h1 {
+  margin: 0 0 1rem;
+  color: var(--verde);
+  text-shadow: 0 0 12px rgba(151, 206, 76, 0.6);
+}
+
+.buscador {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+input,
+button {
+  font: inherit;
+  border-radius: 999px;
+  border: 0;
+  padding: 0.6rem 1.1rem;
+}
+
+input {
+  width: min(100%, 420px);
+}
+
+button {
+  background: var(--verde);
+  color: #10200a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.contenido {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+
+.estado {
+  text-align: center;
+  color: var(--suave);
+}
+
+.estado.error {
+  color: var(--error);
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.tarjeta {
+  position: relative;
+  background: var(--panel);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(68, 195, 212, 0.25);
+}
+
+.tarjeta img {
+  width: 100%;
+  display: block;
+}
+
+.tarjeta h3 {
+  margin: 0.6rem 0.8rem 0.2rem;
+  font-size: 1rem;
+}
+
+.tarjeta p {
+  margin: 0 0.8rem 0.8rem;
+  color: var(--suave);
+  font-size: 0.85rem;
+}
+
+.estrella {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: rgba(0, 0, 0, 0.55);
+  color: #ffd84d;
+  font-size: 1.2rem;
+  padding: 0.3rem 0.6rem;
+}
+
+.paginacion {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+
+.laterales {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.caja {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+}
+
+.caja h2 {
+  margin-top: 0;
+  color: var(--cian);
+}
+
+table {
+  width: 100%;
+  margin-top: 0.8rem;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 0.3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* display: flex pisaría el atributo hidden */
+.paginacion[hidden] {
+  display: none;
+}
