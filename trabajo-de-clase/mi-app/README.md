@@ -1,5 +1,7 @@
 # mi-app · Primeros pasos con React
 
+> **Clase:** del 7 al 28 de octubre de 2026 (Unidad 3), fecha aproximada según la guía docente y el ritmo de las misiones. Los ejercicios 1.1 y el aplausómetro se hicieron en esas clases; 1.2, 1.3, el reto jefe, el contador y los tests de la U7 se completaron el 16 de diciembre de 2026.
+
 Proyecto de **React + Vite** para los ejercicios de la unidad de React (cuaderno 3).
 
 ## Ejercicios

@@ -1,5 +1,7 @@
 # Unidad 1 · Ejercicios de clase (cuaderno 1)
 
+> **Clase:** 16 y 23 de septiembre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Los ejercicios se completaron el 16 de diciembre de 2026.
+
 Ejercicios de las diapositivas de la **Unidad 1 — Introducción a JavaScript y al cliente web**: los «Ahora tú» del nivel 1, las misiones del nivel 2 y el reto jefe. La Misión 1 (el oráculo de los números) está en [misiones/mision1/](../../misiones/mision1/).
 
 Todo es HTML + CSS + JavaScript puro: se abre el `index.html` de cada carpeta en el navegador (o con Live Server). Los estilos compartidos están en `comun.css`.

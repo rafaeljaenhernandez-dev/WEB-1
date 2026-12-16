@@ -1,5 +1,7 @@
 # Unidad 2 · Ejercicios de clase (cuaderno 2)
 
+> **Clase:** 30 de septiembre y 7 de octubre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Los ejercicios se completaron el 16 de diciembre de 2026.
+
 Ejercicios de las diapositivas de la **Unidad 2 — JavaScript avanzado y herramientas del frontend**: los «Ahora tú» del nivel 1, las tres misiones y el reto jefe.
 
 | Ejercicio | Carpeta | Cómo se prueba | Qué hace |

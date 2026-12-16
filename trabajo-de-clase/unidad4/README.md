@@ -1,5 +1,7 @@
 # Unidad 4 · Ejercicios de clase (cuaderno 4)
 
+> **Clase:** 4 y 11 de noviembre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Los ejercicios se completaron el 16 de diciembre de 2026.
+
 Ejercicios de las diapositivas de la **Unidad 4: Formularios y peticiones HTTP**. Los «Ahora tú» y las tres misiones están en una sola app con menú ([ejercicios/](ejercicios/)); el reto jefe es un proyecto aparte.
 
 | Ejercicio | Dónde | Qué hace |
