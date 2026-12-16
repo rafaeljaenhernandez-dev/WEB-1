@@ -33,7 +33,7 @@ Cada proyecto está en su propia carpeta, con su código y su propio README.
 | ⬛ Unidad 6 · Next.js | 2 y 9 dic | [trabajo-de-clase/unidad6/cuaderno6/](trabajo-de-clase/unidad6/cuaderno6/) · [README](trabajo-de-clase/unidad6/cuaderno6/README.md) | Ejercicios del cuaderno 6 en un proyecto Next.js 16: rutas, layouts, rutas dinámicas y `loading.tsx`; Operación Portfolio, el bazar galáctico, el libro de visitas (Server Action y Route Handler) y el reto jefe La Gaceta. |
 | 🧪 Unidad 7 · Testing | 9 dic | [trabajo-de-clase/unidad7/](trabajo-de-clase/unidad7/README.md) | Ejercicios 1-9 de Vitest y Testing Library sobre mi-app (U3) y el proyecto de la U4, y el reto de la regresión documentada en Mission Control. |
 
-La columna «Clase» indica cuándo se vio cada unidad (fecha aproximada, según la guía docente y las fechas de las misiones). Los ejercicios que faltaban se subieron a GitHub el 16 de diciembre de 2026.
+La columna «Clase» indica cuándo se vio cada unidad (fecha aproximada, según la guía docente y las fechas de las misiones). Los ejercicios que faltaban se subieron a GitHub el 16 de diciembre de 2026, aunque estuvieran la mayoria hecha de antes hasta hoy no nos dimos cuenta que no se estaban subiendo.
 
 ## Estructura
 
