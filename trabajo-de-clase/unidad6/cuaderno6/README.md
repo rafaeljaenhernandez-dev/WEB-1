@@ -1,6 +1,6 @@
 # Cuaderno 6 · Next.js
 
-> **Clase:** 2 y 9 de diciembre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Los ejercicios se completaron el 16 de diciembre de 2026.
+> **Clase:** 2 y 9 de diciembre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Subidos a GitHub el 16 de diciembre de 2026.
 
 Ejercicios de clase de la Unidad 6 en un solo proyecto de Next.js 16 (App Router, TypeScript y Tailwind v4). Cada ejercicio vive en su ruta y la portada `/` enlaza a todos.
 

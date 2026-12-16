@@ -1,6 +1,6 @@
 # Unidad 7 · Ejercicios de clase (testing)
 
-> **Clase:** 9 de diciembre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Los ejercicios se completaron el 16 de diciembre de 2026.
+> **Clase:** 9 de diciembre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Subidos a GitHub el 16 de diciembre de 2026.
 
 Los ejercicios de la **Unidad 7: Testing** se hacen sobre los proyectos de unidades anteriores, como piden las diapositivas («el de la U3 sirve», «tu aplicación de la U4»). Por eso no hay código en esta carpeta: este README dice dónde está cada uno.
 

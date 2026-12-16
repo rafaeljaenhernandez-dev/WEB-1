@@ -1,6 +1,6 @@
 # Unidad 5 · Ejercicios de clase (cuaderno 5)
 
-> **Clase:** 18 y 25 de noviembre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Los ejercicios se completaron el 16 de diciembre de 2026.
+> **Clase:** 18 y 25 de noviembre de 2026, fecha aproximada según la guía docente y el ritmo de las misiones. Subidos a GitHub el 16 de diciembre de 2026.
 
 Ejercicios de las diapositivas de la **Unidad 5: Tailwind CSS**. Los «Ahora tú» y las tres misiones están en una sola app con menú ([ejercicios/](ejercicios/)); el reto jefe es un proyecto aparte.
 
